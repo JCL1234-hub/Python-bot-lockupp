@@ -9,7 +9,7 @@ from telebot import types
 from flask import Flask
 
 # ================= CONFIGURATION =================
-TOKEN = "8753000209:AAH8mnXo6ToVeN-f2Z3jv9HGpQvD7LhWOPg"
+TOKEN = "8947263222:AAHN6bqz9kctx5v5ivnzSUdOWwe2J3lwwPo"
 OWNER_ID = 8368189873
 bot = telebot.TeleBot(TOKEN)
 
